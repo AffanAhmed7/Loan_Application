@@ -6,5 +6,5 @@ export const stepRegistry = [
   { id: 'step-5-employment', title: 'Employment & Income' },
   { id: 'step-6-co-applicant', title: 'Co-Applicant' },
   { id: 'step-7-documents', title: 'Documents' },
-  { id: 'step-8-review', title: 'Review & Submit' }
+  { id: 'step-8-review', title: 'Review & Submit' },
 ];
